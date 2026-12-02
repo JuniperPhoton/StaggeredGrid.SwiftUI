@@ -25,4 +25,13 @@ When there are not enough width:
 By default, the layout will perform animation when the width is changed.
 You can disable it by setting `animated` to `false` in the initializer.
 
-> Note: To add spacing between items, you use `padding` modifier to your items view. This StaggeredGrid currently does not support spacing between items.
+To add spacing between items and rows, pass `horizontalSpacing` and `verticalSpacing`:
+
+```swift
+StaggeredGrid(horizontalSpacing: 4, verticalSpacing: 4) {
+  Item(text: "Fish")
+  Item(text: "Gloomy")
+}
+```
+
+Spacing is only added between items, not around the edges. Items in the same row are vertically centered.
